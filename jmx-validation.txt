@@ -1,0 +1,3 @@
+JMX XML validation: PASSED
+The PyTodo_Load_Test.jmx file was parsed successfully as XML.
+This verifies file structure only; it does not prove a live JMeter performance run.
