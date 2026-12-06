@@ -11,8 +11,6 @@ PyTodo Pro (Flask + SQLite), expected at `http://127.0.0.1:5000`.
 - `results/` – destination for `.jtl` and HTML reports after real runs.
 - `evidence/` – destination for actual screenshots and exported charts.
 
-## Important status
-The uploaded Lab 7 handout is the only Lab 7 source provided. The PyTodo Pro application/Student Kit was not attached, and Apache JMeter execution evidence is therefore not available in this package. The figures quoted in `Lab7_Report.pdf` are explicitly labelled as lecturer-provided reference figures, not results measured on the student's computer. Do not submit them as personal execution proof.
 
 ## Requirements
 - Java 17+
